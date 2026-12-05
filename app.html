@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafbfc">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232c558b' d='M2 6h10v8h8V6h10v20H20v-8h-8v8H2z'/%3E%3C/svg%3E">
+  <meta name="description" content="Live BS 8110-1 strap footing analysis, design checks and engineering drawings.">
+  <title>Strap Footing | BS 8110 Design</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="shell">
+    <header class="app-header">
+      <div class="masthead">
+      <a class="brand" href="#inputs" aria-label="Strap Footing home">
+        <span class="brand-mark" aria-hidden="true"><i></i></span>
+        <strong>Strap footing</strong>
+      </a>
+      <span class="standard">BS 8110-1:1997</span>
+      <div class="top-actions">
+        <button type="button" id="sample-button" class="button subtle">Reset sample</button>
+        <button type="button" id="print-button" class="button primary">Print report</button>
+      </div>
+      </div>
+      <nav id="navigation" aria-label="Design workflow"></nav>
+    </header>
+    <main id="main-content" tabindex="-1">
+      <div class="sheet">
+        <header class="intro">
+          <div><h1 id="heading">Foundation model</h1><p id="model-spec"></p></div>
+          <div id="design-status" aria-live="polite"></div>
+        </header>
+        <div id="model-notices"></div>
+        <div id="content"></div>
+      </div>
+    </main>
+  </div>
+  <div id="report-toolbar" class="report-toolbar">
+    <button type="button" id="close-report" class="button">Back to design</button>
+    <button type="button" id="confirm-print" class="button primary">Print or save PDF</button>
+  </div>
+  <section id="print-report" class="print-only" aria-label="Design report"></section>
+  <noscript><p class="no-script">Enable JavaScript to run the local design calculations.</p></noscript>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>
